@@ -224,7 +224,7 @@ footer p{font:500 .6rem var(--f-sans);letter-spacing:5px;color:var(--vino)}
   <div class="pg rv up"><h4>Padres de la Novia</h4><p>Raúl Guerra<br>Estela Tovar</p></div>
   <div class="pg rv up" style="transition-delay:.1s"><h4>Padres del Novio</h4><p>Silvia Bello<br>Leobardo Espiritu</p></div>
   <div class="pg rv up" style="transition-delay:.2s"><h4>Padrinos de Boda</h4><p>Luz María López<br>José Ramírez</p></div>
-  <div class="pg rv up" style="transition-delay:.3s"><h4>Madrina de Bautizo</h4><p>Lucero Guerra</p></div>
+  <div class="pg rv up" style="transition-delay:.3s"><h4>Padrinos de Bautizo</h4><p>Lucero Guerra<br>Víctor Jaimes</p></div>
 
   <div class="ph rv zoom"><img src="assets/2.jpg" alt="Evelyn y Elihud" loading="lazy"></div>
 
@@ -280,7 +280,7 @@ footer p{font:500 .6rem var(--f-sans);letter-spacing:5px;color:var(--vino)}
   <div class="divider rv up"><i class="fa-regular fa-clock"></i></div>
   <div class="tl" id="itinerario"></div>
 
-  <div class="ph rv zoom"><img src="assets/6.jpg" alt="Evelyn y Elihud" loading="lazy"></div>
+  <div class="ph rv zoom"><img src="assets/10.jpg" alt="Evelyn, Elihud y Regina" loading="lazy"></div>
 
   <h2 class="shine rv up" style="margin-top:10px">HOSPEDAJE</h2>
   <div class="divider rv up"><i class="fa-solid fa-bed"></i></div>
@@ -324,7 +324,6 @@ footer p{font:500 .6rem var(--f-sans);letter-spacing:5px;color:var(--vino)}
   <a class="btn rv up" target="_blank" href="https://drive.google.com/drive/folders/1suNiA98XWhSSUw9fWLlVlPaN0IfeftVR?usp=sharing"><i class="fa-brands fa-google-drive"></i> Subir mis fotos</a>
 
   <div class="ph rv zoom" style="margin-top:34px"><img src="assets/9.jpg" alt="Regina" loading="lazy"></div>
-  <div class="ph rv zoom"><img src="assets/10.jpg" alt="Evelyn, Elihud y Regina" loading="lazy"></div>
 
   <!-- RSVP -->
   <div class="fbox shine-card rv up" style="margin-top:20px">
@@ -372,11 +371,10 @@ const ITINERARIO = [
   {h:"13:00 HRS", e:"Ceremonia de Boda y Bautizo", i:"fa-church"},
   {h:"14:30 HRS", e:"Recepción", i:"fa-champagne-glasses"}
 ];
-const HOSPEDAJE = [ // agrega name y web cuando los tengas
-  {name:"Hotel Lancaster", map:"https://maps.app.goo.gl/uDH6WWVrJeJcPfvTA?g_st=ic", web:""},
-  {name:"Linaloe", map:"https://maps.app.goo.gl/A2vMEmAZ1Qn6i7pY8?g_st=ic", web:""},
-  {name:"Hotel Romance Paraíso", map:"https://maps.app.goo.gl/poakufyKCrgHKFU56?g_st=aw", web:""},
-  {name:"Club Campestre Rancho Tixtla", map:"https://maps.app.goo.gl/2DHtqiT1HH8x7ATx8?g_st=aw", web:""}
+const HOSPEDAJE = [ // cambia "name" por el nombre real de cada hotel (y agrega web si lo tienen)
+  {name:"Opción de hospedaje 1", map:"https://maps.app.goo.gl/41PhjBXwN9onSvQo9?g_st=iw", web:""},
+  {name:"Opción de hospedaje 2", map:"https://maps.app.goo.gl/rRHUtK3efN83LUpw7?g_st=iw", web:""},
+  {name:"Opción de hospedaje 3", map:"https://maps.app.goo.gl/cgPV9rAcBuhZv7NC7?g_st=iw", web:""}
 ];
 
 /* =================== SOBRE =================== */
@@ -433,7 +431,105 @@ const cdT=setInterval(()=>{
 
 /* =================== PASES NOMINALES INVYTIA (?id=n) =================== */
 const INVITADOS = {
-  // Formato:  "1": { inv:"Nombre del invitado o familia", nombres:["Persona 1","Persona 2"] },
+  "1": { inv:"Gerardo Tovar Y Carolina Alcántara", nombres:["Gerardo Tovar", "Carolina Alcántara"] },
+  "2": { inv:"Guadalupe Tovar, Eduardo Nieto y Nancy Nieto", nombres:["Guadalupe Tovar", "Eduardo Nieto", "Nancy Nieto"] },
+  "3": { inv:"Enrique Tovar, Maria Huitron, Cristian Tovar, Alondra Tovar y Carlos Cruz", nombres:["Enrique Tovar", "Maria Huitron", "Cristian Tovar", "Alondra Tovar", "Carlos Cruz"] },
+  "4": { inv:"Julia Tovar, Antonio Alvarado y Sara Espinoza", nombres:["Julia Tovar", "Antonio Alvarado", "Sara Espinoza"] },
+  "5": { inv:"Elia Tovar, Pedro del Angel, Andrea del Angel y Citlali del Angel", nombres:["Elia Tovar", "Pedro del Angel", "Andrea del Angel", "Citlali del Angel"] },
+  "6": { inv:"Ofelia Segura y Guadalupe Tovar", nombres:["Ofelia Segura", "Guadalupe Tovar"] },
+  "7": { inv:"Rosa Tovar y Gabriel Ojeda", nombres:["Rosa Tovar", "Gabriel Ojeda"] },
+  "8": { inv:"Eduardo Carrillo, Olga Pereira,Edgar Carrillo y Eduardo Pereira", nombres:["Eduardo Carrillo", "Olga Pereira", "Edgar Carrillo", "Eduardo Pereira"] },
+  "9": { inv:"Francisco Tovar", nombres:["Francisco Tovar"] },
+  "10": { inv:"Silvia Cisneros", nombres:["Silvia Cisneros"] },
+  "11": { inv:"Vidal Cisneros y Sarah de cisneros", nombres:["Vidal Cisneros", "Sarah de cisneros"] },
+  "12": { inv:"Alfonso Mejia y Maritza Meneses", nombres:["Alfonso Mejia", "Maritza Meneses"] },
+  "13": { inv:"Ricardo Meneses, Gema de Meneses y Dominic Meneses", nombres:["Ricardo Meneses", "Gema de Meneses", "Dominic Meneses"] },
+  "14": { inv:"Daniel Tovar y Arleth Cruz", nombres:["Daniel Tovar", "Arleth Cruz"] },
+  "15": { inv:"Veronica Tovar y Osvaldo Tovar", nombres:["Veronica Tovar", "Osvaldo Tovar"] },
+  "16": { inv:"Angelica Guerra, Abril Rojas, Antonio Vazquez, Sebastián Guerra, Aurora Vazquez y Antonella Vazquez", nombres:["Angelica Guerra", "Abril Rojas", "Antonio Vazquez", "Sebastián Guerra", "Aurora Vazquez", "Antonella Vazquez"] },
+  "17": { inv:"Guadalupe Rodríguez y acompañante 1, Acompañante 2", nombres:["Guadalupe Rodríguez", "Acompañante 1", "Acompañante 2"] },
+  "18": { inv:"Antonio Ramos y Yuliana Enriquez", nombres:["Antonio Ramos", "Yuliana Enriquez"] },
+  "19": { inv:"Fernando Ramos y pareja", nombres:["Fernando Ramos", "Pareja"] },
+  "20": { inv:"Melisa Alfaro Y Oscar A.", nombres:["Melisa Alfaro", "Oscar A."] },
+  "21": { inv:"Alma Albino e Ian Romero", nombres:["Alma Albino", "Ian Romero"] },
+  "22": { inv:"Josue Romero Y Gady Mora", nombres:["Josue Romero", "Gady Mora"] },
+  "23": { inv:"Mariano Hernández", nombres:["Mariano Hernández"] },
+  "24": { inv:"Josue Osorio", nombres:["Josue Osorio"] },
+  "25": { inv:"Jair Tafoya", nombres:["Jair Tafoya"] },
+  "26": { inv:"Ana Sanchez, Mario Camacho, Luisa Sanchez Y Victoria Camacho", nombres:["Ana Sanchez", "Mario Camacho", "Luisa Sanchez", "Victoria Camacho"] },
+  "27": { inv:"Cesar Escamilla", nombres:["Cesar Escamilla"] },
+  "28": { inv:"Daniel Aviles", nombres:["Daniel Aviles"] },
+  "29": { inv:"Alberto Gonzales", nombres:["Alberto Gonzales"] },
+  "30": { inv:"Alma Moyo", nombres:["Alma Moyo"] },
+  "31": { inv:"Victor Jaimes, Judit Jaimes,Carmen Jaimes,", nombres:["Victor Jaimes", "Judit Jaimes", "Carmen Jaimes"] },
+  "32": { inv:"Juan Serrano y Antonia Vargas", nombres:["Juan Serrano", "Antonia Vargas"] },
+  "33": { inv:"Arturo Aranda", nombres:["Arturo Aranda"] },
+  "34": { inv:"Ruben Sandoval y Aylen Cab", nombres:["Ruben Sandoval", "Aylen Cab"] },
+  "35": { inv:"Luis Ortega y Jorgue Chedraui", nombres:["Luis Ortega", "Jorgue Chedraui"] },
+  "36": { inv:"Alejandra Islas", nombres:["Alejandra Islas"] },
+  "37": { inv:"Karla Sanchez", nombres:["Karla Sanchez"] },
+  "38": { inv:"Andres Orozco, Porfirio Orozco, Silvia Moguel, Aranxa Anda", nombres:["Andres Orozco", "Porfirio Orozco", "Silvia Moguel", "Aranxa Anda"] },
+  "39": { inv:"Jose Mario Marmolejo y Angel", nombres:["Jose Mario Marmolejo", "Angel"] },
+  "40": { inv:"Carlos Marroquin y Aranza Limon", nombres:["Carlos Marroquin", "Aranza Limon"] },
+  "41": { inv:"Jimena Armenta y Mauricio Hernandez", nombres:["Jimena Armenta", "Mauricio Hernandez"] },
+  "42": { inv:"Yamir Catalán y Ameyalli Cortes", nombres:["Yamir Catalán", "Ameyalli Cortes"] },
+  "43": { inv:"Paulina Rosales ,Jehry Duran y Camila Duran", nombres:["Paulina Rosales", "Jehry Duran", "Camila Duran"] },
+  "44": { inv:"Marisol juarez y Marco Martinez", nombres:["Marisol juarez", "Marco Martinez"] },
+  "45": { inv:"Diana Orozco y James Dudly", nombres:["Diana Orozco", "James Dudly"] },
+  "46": { inv:"Ricardo Ortiz", nombres:["Ricardo Ortiz"] },
+  "47": { inv:"Miguel Albañil", nombres:["Miguel Albañil"] },
+  "48": { inv:"Andrea Ayala y Alberto Belmont", nombres:["Andrea Ayala", "Alberto Belmont"] },
+  "49": { inv:"Jose Ramirez, Luz María Lopez y Abed Ramirez", nombres:["Jose Ramirez", "Luz María Lopez", "Abed Ramirez"] },
+  "50": { inv:"Miguel Luna, Jimena Luna, Francisco Perez", nombres:["Miguel Luna", "Jimena Luna", "Francisco Perez"] },
+  "51": { inv:"Luis Luna, Adan", nombres:["Luis Luna", "Adan"] },
+  "52": { inv:"Adelfa Espíritu", nombres:["Adelfa Espíritu"] },
+  "53": { inv:"Marco Luna, Seidy Villarreal, Andrea Luna,Daniela Luna", nombres:["Marco Luna", "Seidy Villarreal", "Andrea Luna", "Daniela Luna"] },
+  "54": { inv:"Mario Luna,Luisa Daniño, Naomi Daniño,Valentina Daniño,Liam Luna", nombres:["Mario Luna", "Luisa Daniño", "Naomi Daniño", "Valentina Daniño", "Liam Luna"] },
+  "55": { inv:"Emilio Espiritu,Ana Paulina Padilla,Maria José Padilla,Emiliano Espiritu", nombres:["Emilio Espiritu", "Ana Paulina Padilla", "Maria José Padilla", "Emiliano Espiritu"] },
+  "56": { inv:"Alejandro Espíritu,Angeles Cruz", nombres:["Alejandro Espíritu", "Angeles Cruz"] },
+  "57": { inv:"Guadalupe Espiritu, Jeronimo Espiritu,Santiago", nombres:["Guadalupe Espiritu", "Jeronimo Espiritu", "Santiago"] },
+  "58": { inv:"Alejandra Espiritu, Emma Espiritu", nombres:["Alejandra Espiritu", "Emma Espiritu"] },
+  "59": { inv:"Cecilia Espiritu", nombres:["Cecilia Espiritu"] },
+  "60": { inv:"Albiluz Espiritu, Estrella Bello,Osmany Bello", nombres:["Albiluz Espiritu", "Estrella Bello", "Osmany Bello"] },
+  "61": { inv:"Jesus Valdez, Lucía Abrahan , Eitan Valdez", nombres:["Jesus Valdez", "Lucía Abrahan", "Eitan Valdez"] },
+  "62": { inv:"Juan Espiritu, Alicia Tlatempa, Ema Espiritu", nombres:["Juan Espiritu", "Alicia Tlatempa", "Ema Espiritu"] },
+  "63": { inv:"Oscar Espiritu, Juan Espiritu, Romina Espiritu", nombres:["Oscar Espiritu", "Juan Espiritu", "Romina Espiritu"] },
+  "64": { inv:"Laura Espiritu, Elisa Gonzalez, Leonardo Gonzalez, Raul Gonzalez", nombres:["Laura Espiritu", "Elisa Gonzalez", "Leonardo Gonzalez", "Raul Gonzalez"] },
+  "65": { inv:"Mirna Bello, Eric Alcaraz, Fernando Alcaraz,Rodrigo Alcaraz", nombres:["Mirna Bello", "Eric Alcaraz", "Fernando Alcaraz", "Rodrigo Alcaraz"] },
+  "66": { inv:"Guadalupe Villegas, Carlos Morlet, Emiliano Morlet, Rafael Morlet", nombres:["Guadalupe Villegas", "Carlos Morlet", "Emiliano Morlet", "Rafael Morlet"] },
+  "67": { inv:"Mario Peñaloza, Lucia Medina", nombres:["Mario Peñaloza", "Lucia Medina"] },
+  "68": { inv:"Victor Peñaloza,Erendira Pastrana,Atzin Peñaloza", nombres:["Victor Peñaloza", "Erendira Pastrana", "Atzin Peñaloza"] },
+  "69": { inv:"Marta Basilio, Melisa Castro,Omar Marquez", nombres:["Marta Basilio", "Melisa Castro", "Omar Marquez"] },
+  "70": { inv:"Alejandro Castro, Dulce Leyva", nombres:["Alejandro Castro", "Dulce Leyva"] },
+  "71": { inv:"Jaqueline Basilio, Hugo Garcia, Fernanda Garcia, Santiago Garcia", nombres:["Jaqueline Basilio", "Hugo Garcia", "Fernanda Garcia", "Santiago Garcia"] },
+  "72": { inv:"Rosario Gómez, Juan Gómez", nombres:["Rosario Gómez", "Juan Gómez"] },
+  "73": { inv:"Abel morales, Guadalupe Morales, Mercedes Morales,Maribel Morales, Francisco Morales", nombres:["Abel morales", "Guadalupe Morales", "Mercedes Morales", "Maribel Morales", "Francisco Morales"] },
+  "74": { inv:"Jesus Gonzalez, Elena Rosas, Jennifer Gonzalez", nombres:["Jesus Gonzalez", "Elena Rosas", "Jennifer Gonzalez"] },
+  "75": { inv:"Efigenia Gómez, Domingo Miér, Socorro Miér, Angelica miér", nombres:["Efigenia Gómez", "Domingo Miér", "Socorro Miér", "Angelica miér"] },
+  "76": { inv:"Natividad miér, Juan Sanchez, Viridiana Sanchez", nombres:["Natividad miér", "Juan Sanchez", "Viridiana Sanchez"] },
+  "77": { inv:"Carilu Sanchez y Esposo", nombres:["Carilu Sanchez", "Esposo"] },
+  "78": { inv:"Gustavo Mier, Guadalupe Basilio", nombres:["Gustavo Mier", "Guadalupe Basilio"] },
+  "79": { inv:"Patricia Trujillo, Javier Moreno, Rodrigo Moreno,Michelle Marquez", nombres:["Patricia Trujillo", "Javier Moreno", "Rodrigo Moreno", "Michelle Marquez"] },
+  "80": { inv:"Maria Isabel Trujillo, Miguel Savedra, Valeria Nava, Alejandro Savedra", nombres:["Maria Isabel Trujillo", "Miguel Savedra", "Valeria Nava", "Alejandro Savedra"] },
+  "81": { inv:"Teresa Hernandez, Fernando Bello,Jose Juan Bello, Fatima Bello", nombres:["Teresa Hernandez", "Fernando Bello", "Jose Juan Bello", "Fatima Bello"] },
+  "82": { inv:"Roberto Nabor, Leonor Basilio,Pavel Nabor", nombres:["Roberto Nabor", "Leonor Basilio", "Pavel Nabor"] },
+  "83": { inv:"Antonio Nabor , Damaris Salazar", nombres:["Antonio Nabor", "Damaris Salazar"] },
+  "84": { inv:"Alexander Nabor, Lauren Catalán , Hijo", nombres:["Alexander Nabor", "Lauren Catalán", "Hijo"] },
+  "85": { inv:"Rodolfo Basilio,Carmen Basilio , Rodolfo Basilio, Zuly Basilio", nombres:["Rodolfo Basilio", "Carmen Basilio", "Rodolfo Basilio", "Zuly Basilio"] },
+  "86": { inv:"Antonio Valle , Maria de Jesús Ageles, Juan Valle , Rodrigo Valle", nombres:["Antonio Valle", "Maria de Jesús Ageles", "Juan Valle", "Rodrigo Valle"] },
+  "87": { inv:"Guillermo Ricardez,Araceli Vilchiz,Any Ricardez,Isis Ricardez", nombres:["Guillermo Ricardez", "Araceli Vilchiz", "Any Ricardez", "Isis Ricardez"] },
+  "88": { inv:"Israel Dircio,Isabel De La Cruz", nombres:["Israel Dircio", "Isabel De La Cruz"] },
+  "89": { inv:"Tomas Vargas,Matilde Pineda,Tonatiu Vargas", nombres:["Tomas Vargas", "Matilde Pineda", "Tonatiu Vargas"] },
+  "90": { inv:"Magnolia Basilio", nombres:["Magnolia Basilio"] },
+  "91": { inv:"Patricia Basilio, Jose Luis Garcia", nombres:["Patricia Basilio", "Jose Luis Garcia"] },
+  "92": { inv:"Ulises Basilio, Janet", nombres:["Ulises Basilio", "Janet"] },
+  "93": { inv:"Gregorio Salgado", nombres:["Gregorio Salgado"] },
+  "94": { inv:"Horst Beitz, Xandra Serafin", nombres:["Horst Beitz", "Xandra Serafin"] },
+  "95": { inv:"Ines Peñaloza, Francisco Peralta, Rene Peralta", nombres:["Ines Peñaloza", "Francisco Peralta", "Rene Peralta"] },
+  "96": { inv:"Carmen tovar, Hugo Ortiz", nombres:["Carmen tovar", "Hugo Ortiz"] },
+  "97": { inv:"Rosario Tovar, Yolotzin Tovar", nombres:["Rosario Tovar", "Yolotzin Tovar"] },
+  "98": { inv:"Alejandra Medrano", nombres:["Alejandra Medrano"] },
+  "99": { inv:"Paola Alpizar", nombres:["Paola Alpizar"] }
 };
 let guestId=null, guestInv='', guestNames=[];
 (function(){
@@ -441,9 +537,10 @@ let guestId=null, guestInv='', guestNames=[];
   if(guestId && INVITADOS[guestId]){ guestInv=INVITADOS[guestId].inv; guestNames=INVITADOS[guestId].nombres; }
   else if(q.get('nombres')){ guestNames=q.get('nombres').split(',').map(x=>x.trim()); guestInv=q.get('invitado')||guestNames.join(' y '); }
   if(!guestNames.length) return;
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   pase.style.display='block'; gName.textContent=guestInv; gPases.textContent=guestNames.length;
   gList.innerHTML='<label style="font:500 .72rem var(--f-sans);letter-spacing:2px;color:var(--vino);display:block;margin-bottom:6px">SELECCIONA QUIÉNES ASISTEN:</label>'+
-    guestNames.map((n,i)=>`<div class="gr" data-n="${n.replace(/"/g,'&quot;')}"><span class="gn">${n}</span><div class="rad"><label><input type="radio" name="a${i}" value="Sí"><span>Sí</span></label><label><input type="radio" name="a${i}" value="No"><span>No</span></label></div></div>`).join('');
+    guestNames.map((n,i)=>`<div class="gr" data-n="${esc(n)}"><span class="gn">${esc(n)}</span><div class="rad"><label><input type="radio" name="a${i}" value="Sí"><span>Sí</span></label><label><input type="radio" name="a${i}" value="No"><span>No</span></label></div></div>`).join('');
   genInputs.style.display='none';
 })();
 
